@@ -249,7 +249,7 @@ Russell, S., & Norvig, P. (2020). **Artificial Intelligence: A Modern Approach**
 El algoritmo implementado sigue los principios y la metodología descritos en estas secciones del libro, adaptados específicamente para el problema de clasificación de spam.
 
 ## Autor
-
+Christian Jesús Pérez López
 Proyecto desarrollado como práctica de aprendizaje supervisado en inteligencia artificial.
 
 ## Licencia

@@ -1,0 +1,11 @@
+# Dependencias del proyecto de Filtro de Spam
+# No se requieren dependencias externas para la implementación básica
+# El proyecto usa solo la biblioteca estándar de Python
+
+# Si se desea usar scikit-learn para comparación o mejoras futuras:
+# scikit-learn>=1.0.0
+# numpy>=1.21.0
+
+# Para análisis de datos más avanzado:
+# pandas>=1.3.0
+# matplotlib>=3.4.0
